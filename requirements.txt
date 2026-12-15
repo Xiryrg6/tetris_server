@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+websockets
+requests
+pytest
+pytest-asyncio
+httpx
